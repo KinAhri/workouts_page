@@ -2153,10 +2153,26 @@
 "start_date": "2026-12-07 08:03:11",
 "start_date_local": "2026-12-07 17:03:11",
 "location_country": "\u52a0\u5e83\u901a, \u82e5\u677e\u753a, \u4e0a\u9670, \u8c50\u5ca1\u5e02, \u5175\u5e93\u53bf/\u5175\u5eab\u7e23, 668-0031, \u65e5\u672c",
-"summary_polyline": "emaxEeiyuXmD~A[TsAn@YHg@X]LeAh@e@PABDHLl@t@~BNXVb@Z`@LJn@Zl@Nj@D",
+"summary_polyline": null,
 "average_heartrate": 127.0,
 "average_speed": 3.078999996185303,
 "elevation_gain": 17.0,
+"streak": 1
+},
+{
+"run_id": 1797403779000,
+"name": "Toyooka City - Base",
+"distance": 5809.5,
+"moving_time": "0:30:59.475000",
+"type": "Run",
+"subtype": "Run",
+"start_date": "2026-12-16 06:49:39",
+"start_date_local": "2026-12-16 15:49:39",
+"location_country": "\u52a0\u5e83\u901a, \u82e5\u677e\u753a, \u4e0a\u9670, \u8c50\u5ca1\u5e02, \u5175\u5e93\u53bf/\u5175\u5eab\u7e23, 668-0031, \u65e5\u672c",
+"summary_polyline": "ge~wEsyzuXu@@WCu@DYEy@Bm@A{ABUAYBgBAYDoBGa@BQC{ABWC]Bc@E[DYAW@]A[BWEYBo@@YA[B_@ZMBKKYk@ICMFSV[\\ULILOHMRSNQRMJ]b@s@l@ILQPw@hAm@`@q@t@i@d@g@p@QPe@r@k@d@STIFSXoApA[d@EBICUOa@Hq@b@k@Zw@ZSL]NQ@YNMDoAv@y@l@YNSPSHuA|@QN{A~@iAf@[TWH_DzA}Ap@w@`@q@Xw@b@YLgDdBQFQJo@VaB|@mAh@SFEBCPO\\@Jb@nAn@~AX`@p@n@b@RPDn@LXBlA@p@EbBBnAChA@V]?UJ[@e@AW@]AM@Q?o@EoCCQBUFKf@SxA]tAe@bHiEdBkAjBcA`@]^SzCgC\\UNO\\Wh@i@vCcC`A_ATOLMn@g@JOHWDAdA@tDEv@BzACTBNAfBBR@TF\\Ev@@JJDL?LB~FA|A@JXRBLCTAVDHD?v@Ej@Bv@Cj@B^CrA@ZCzDDVE|A?XB~CEt@DfACp@DBE?ECq@@cA",
+"average_heartrate": 134.0,
+"average_speed": 3.121000051498413,
+"elevation_gain": 19.0,
 "streak": 1
 }
 ]
