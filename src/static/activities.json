@@ -2169,10 +2169,26 @@
 "start_date": "2026-12-16 06:49:39",
 "start_date_local": "2026-12-16 15:49:39",
 "location_country": "\u52a0\u5e83\u901a, \u82e5\u677e\u753a, \u4e0a\u9670, \u8c50\u5ca1\u5e02, \u5175\u5e93\u53bf/\u5175\u5eab\u7e23, 668-0031, \u65e5\u672c",
-"summary_polyline": "udaxEenyuX}Ap@w@`@q@Xw@b@YLgDdBQFQJo@VaB|@mAh@SFEBCPO\\@Jb@nAn@~AX`@p@n@b@RPDn@LXBlA@p@EbBBnAChA@V]?UJ[@e@AW@]AM@Q?o@EoCCQBUFKf@SxA]tAe@",
+"summary_polyline": "kuaxEsdyuXaB|@mAh@SFEBCPO\\@Jb@nAn@~AX`@p@n@b@RPDn@LXBlA@p@EbBBnAChA@V]?U",
 "average_heartrate": 134.0,
 "average_speed": 3.121000051498413,
 "elevation_gain": 19.0,
+"streak": 1
+},
+{
+"run_id": 1797920249000,
+"name": "Toyooka City - Base",
+"distance": 5785.92,
+"moving_time": "0:30:59.842000",
+"type": "Run",
+"subtype": "Run",
+"start_date": "2026-12-22 06:17:29",
+"start_date_local": "2026-12-22 15:17:29",
+"location_country": "\u52a0\u5e83\u901a, \u82e5\u677e\u753a, \u4e0a\u9670, \u8c50\u5ca1\u5e02, \u5175\u5e93\u53bf/\u5175\u5eab\u7e23, 668-0031, \u65e5\u672c",
+"summary_polyline": "ed~wEgyzuXCEAo@Do@EgAA_B@g@CM{D?gB@eAA}ABqAAc@BoE?uABoAIK@GFe@RUVKDW\\q@f@}A~AYTg@j@OJq@v@_@Za@b@w@v@OH]`@c@`@c@h@U\\cA|@e@j@{A|Ao@v@kAjAW\\eAdAc@p@KBUOE?ULU@QD{@h@s@^{Af@g@VI@[Te@VAJIPcAv@]f@g@f@a@j@ADDJb@GHD?r@F\\CJg@l@QP}@h@KBWZ_@Zk@ZPj@?LQX_@XMFYRuBp@QB]N{@Ri@R{@Ty@Xi@Lm@Rq@ZoCp@w@X}@RSLkB`@}Aj@o@NiA`@WDGDCDAJAjAB|HCBKDeAAg@GI?CD@@B@^@b@EbFRxEFr@C\\M`@E\\MTEt@?`@Fn@At@Hn@N|Ad@n@ZNLJBDGBOI}@C}A?[CMBYAS@oBCm@BM|A@t@EvDAv@@f@ArDDJEBWAi@AMBQC_@AyDC[Ba@AcBFMhAAbADhCCbC@pA?~@E`ABr@CjAB^Ab@BbA@zAA\\CfCB",
+"average_heartrate": 157.0,
+"average_speed": 3.1070001125335693,
+"elevation_gain": 17.0,
 "streak": 1
 }
 ]
